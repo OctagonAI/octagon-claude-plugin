@@ -2,7 +2,7 @@
 
 ## Get Your Octagon API Key
 
-1. Sign up for a free account at [Octagon](https://app.octagonai.co/signup/?redirectToAfterSignup=https://app.octagonai.co/api-keys)
+1. Sign up for a free account at [Octagon](https://app.octagonai.co/signup/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=sec-footnotes-analysis&redirectToAfterSignup=https://app.octagonai.co/api-keys)
 2. After logging in, from left menu, navigate to **API Keys**
 3. Generate a new API key
 4. Save the key securely - you'll need it for configuration

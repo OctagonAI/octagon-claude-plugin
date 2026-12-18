@@ -7,7 +7,7 @@ startCommand:
     properties:
       octagonApiKey:
         type: string
-        description: Your Octagon API key (get a free one at https://app.octagonai.co/signup)
+        description: Your Octagon API key (get a free one at https://app.octagonai.co/signup?utm_source=smithery&utm_medium=plugin&utm_campaign=octagon-claude-plugin)
   commandFunction: |
     (config) => ({
       command: 'node',

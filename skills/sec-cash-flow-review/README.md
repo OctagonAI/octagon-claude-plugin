@@ -50,7 +50,7 @@ This skill requires the [Octagon Claude plugin](https://github.com/OctagonAI/oct
 
 ### Get Your API Key
 
-1. Sign up at [Octagon](https://app.octagonai.co/signup/?redirectToAfterSignup=https://app.octagonai.co/api-keys)
+1. Sign up at [Octagon](https://app.octagonai.co/signup/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=sec-cash-flow-review&redirectToAfterSignup=https://app.octagonai.co/api-keys)
 2. Navigate to **API Keys** from the left menu
 3. Generate and save your API key
 
